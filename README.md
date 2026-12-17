@@ -1,9 +1,6 @@
 # GAME_PROGRAM – EXERCISE 07
 ## AI Chasing When AI Sees the Player
 
-### Name : YASHWANTH ASV
-### Reg No: 212224230309
-
 ### 1. Aim
 To implement an AI character in Unreal Engine that detects the player using AI Perception and automatically chases the player when detected.
 
